@@ -1,1 +1,1 @@
-Welcome to the monica wiki!
+This document contains information to get you started quickly with Monica.
