@@ -1,1 +1,0 @@
-Monica is a distributed transport system.
