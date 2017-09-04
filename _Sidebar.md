@@ -1,2 +1,5 @@
 *  [Welcome](https://github.com/polarcoral/monica/wiki/Welcome)
 *  [Overview](https://github.com/polarcoral/monica/wiki/Overview)
+*  [Getting started](https://github.com/polarcoral/monica/wiki/Getting started)
+*  [Developer](https://github.com/polarcoral/monica/wiki/Developer)
+*  [Deployment](https://github.com/polarcoral/monica/wiki/Deployment)
