@@ -1,0 +1,1 @@
+Monica is an open source volunteer project under polarcoral.com Foundation. We encourage you to contribute your expertise.
