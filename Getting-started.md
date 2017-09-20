@@ -1,1 +1,1 @@
-This document contains information to get you started quickly with Monica.
+This document contains information to get you started quickly with Monica.Monica is B/S RPC framework. 
