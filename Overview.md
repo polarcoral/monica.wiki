@@ -1,3 +1,3 @@
-Monica is B/S RPC framework.
+Monica is a client server RPC framework.
 
 Architecture
