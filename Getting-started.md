@@ -14,5 +14,7 @@ To start Monica server, you need change the values of each fields in monica.yaml
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Location to store the received files        
 
 Now that the configuration file is prepared, you can start monica server in the following way:     
-<pre><code>java monica.examples.MonicaServer</code></pre>
+<pre><code>java monica.examples.MonicaServer</code></pre>      
+
+## Client
   
