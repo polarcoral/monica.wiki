@@ -20,7 +20,7 @@ Now that the configuration file is prepared, you can start monica server in the 
 To start Monica client, you need change the value of each field in client.yaml which lies in monica-configuration module. Here are the meanings for each one.   
  
 **loadBalance**      
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Loadbalancing argorithom specified for client    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Loadbalancing argorithm specified for client    
 **servers**        
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cluster of servers for registration center    
 
