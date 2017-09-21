@@ -9,5 +9,8 @@ To start Monica server, you need change the values of each fields in monica.yaml
 **servers**        
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Servers for the registration center             
 **storage**     
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Location to store the received files      
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Location to store the received files        
+
+Now that the configuration file is prepared, you can start monica server in the following way:     
+<pre><code>java monica.examples.MonicaServer</code></pre>
   
